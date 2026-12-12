@@ -107,7 +107,6 @@ const { type, header, body, footer } = data
 			<Button
 				size="lg"
 				style={type === 'featured' ? 'secondary' : 'primary'}
-				elevated
 				type="link"
 				link={header.buttonLink}
 			>
@@ -148,7 +147,7 @@ const { type, header, body, footer } = data
 
 <style>
 	.pricing {
-		@apply mx-auto max-w-sm overflow-hidden rounded border border-neutral-100 bg-white text-neutral-500 shadow-xl shadow-neutral-700/5 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 dark:shadow-neutral-950/50 [&_.pricing\_\_header-subtitle]:text-neutral-400;
+		@apply mx-auto max-w-sm overflow-hidden rounded border border-neutral-100 bg-white text-neutral-500 dark:border-neutral-800 dark:bg-neutral-900 dark:text-neutral-300 [&_.pricing\_\_header-subtitle]:text-neutral-400;
 	}
 	.pricing__container {
 		@apply flex flex-col;
@@ -178,6 +177,6 @@ const { type, header, body, footer } = data
 		@apply mb-0 h-16 opacity-0 transition-all duration-300 [.pricing--monthly_&]:-translate-y-16 [.pricing--monthly_&]:opacity-100;
 	}
 	.pricing--featured {
-		@apply border-primary-500 bg-primary-500 text-primary-100 shadow-2xl shadow-primary-500/30 [&_.pricing\_\_header-subtitle]:text-primary-200;
+		@apply border-primary-600 bg-primary-600 text-primary-100 shadow-lg shadow-primary-600/20 [&_.pricing\_\_header-subtitle]:text-primary-200;
 	}
 </style>

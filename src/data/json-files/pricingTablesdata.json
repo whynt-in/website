@@ -1,62 +1,60 @@
 [
 	{
 		"header": {
-			"title": "Essential",
-			"subtitle": "Everything you need to keep your website or software secure, reliable, and up to date.",
+			"title": "Starter",
+			"subtitle": "Essential hosting, security, and backups to keep your website online and worry-free.",
 			"currency": "₹",
-			"price": "999",
+			"price": "199",
 			"priceLabel": "month",
-			"priceMontly": "1199",
+			"priceMontly": "299",
 			"priceLabelMontly": "month",
-			"badge": "Save 17%",
-			"buttonName": "Get started",
+			"badge": "Save 33%",
+			"buttonName": "Get started!",
 			"buttonLink": "/contact"
 		},
 		"body": {
 			"listItems": [
 				{ "listItem": "Fully managed hosting" },
-				{ "listItem": "Managed business email for up to 5 users" },
+				{ "listItem": "1 basic business email / forwarding" },
 				{ "listItem": "SSL certificate & security monitoring" },
-				{ "listItem": "Automated off-site backups" },
-				{ "listItem": "Security patches & compatibility updates" },
-				{ "listItem": "1 improvement request per month" },
-				{ "listItem": "Support within 2 business days" }
+				{ "listItem": "Weekly automated off-site backups" },
+				{ "listItem": "Automated security patches" },
+				{ "listItem": "Email support (2 business days)" }
 			]
 		},
 		"footer": {
-			"buttonName": "Contact sales",
+			"buttonName": "Let's have a quick chat!",
 			"buttonLink": "/contact"
 		},
 		"type": "basic"
 	},
 	{
 		"header": {
-			"title": "Business Plus",
-			"subtitle": "Designed for businesses that want continuous improvements, better performance, and peace of mind.",
+			"title": "Growth",
+			"subtitle": "For growing businesses that need regular updates, faster speeds, and SEO maintenance.",
 			"currency": "₹",
-			"price": "2499",
+			"price": "999",
 			"priceLabel": "month",
-			"priceMontly": "2999",
+			"priceMontly": "1199",
 			"priceLabelMontly": "month",
 			"badge": "Most Popular",
-			"buttonName": "Get started",
+			"buttonName": "Get started!",
 			"buttonLink": "/contact"
 		},
 		"body": {
 			"listItems": [
-				{ "listItem": "Everything in Essential" },
-				{ "listItem": "Managed business email accounts" },
-				{ "listItem": "5 improvement requests per month" },
-				{ "listItem": "SEO & performance optimization" },
-				{ "listItem": "Feature enhancements" },
-				{ "listItem": "Third-party integrations" },
-				{ "listItem": "Proactive uptime monitoring & incident response" },
+				{ "listItem": "Everything in Starter" },
+				{ "listItem": "Business email (up to 3 users)" },
+				{ "listItem": "2 improvement requests per month" },
+				{ "listItem": "SEO & speed optimization" },
+				{ "listItem": "WhatsApp & app integrations" },
+				{ "listItem": "Proactive uptime monitoring" },
 				{ "listItem": "Monthly analytics report" },
-				{ "listItem": "Priority support within 1 business day" }
+				{ "listItem": "1-day WhatsApp & email support" }
 			]
 		},
 		"footer": {
-			"buttonName": "Contact sales",
+			"buttonName": "Let's get in touch!",
 			"buttonLink": "/contact"
 		},
 		"type": "featured"
@@ -64,32 +62,30 @@
 	{
 		"header": {
 			"title": "Enterprise",
-			"subtitle": "A fully managed technology partnership for organizations with custom software and advanced operational needs.",
+			"subtitle": "A dedicated technology partner for custom software, automation, and mission-critical systems.",
 			"currency": "",
 			"price": "Custom",
 			"priceLabel": "",
 			"priceMontly": "Let's talk",
 			"priceLabelMontly": "",
 			"badge": "Custom",
-			"buttonName": "Schedule a consultation",
+			"buttonName": "Schedule a consultation.",
 			"buttonLink": "/contact"
 		},
 		"body": {
 			"listItems": [
-				{ "listItem": "Everything in Business Plus" },
+				{ "listItem": "Everything in Growth" },
 				{ "listItem": "Unlimited improvement requests*" },
-				{ "listItem": "Dedicated account manager" },
-				{ "listItem": "Custom software development" },
-				{ "listItem": "Managed business email for your organization" },
-				{ "listItem": "Advanced API & third-party integrations" },
-				{ "listItem": "Infrastructure & deployment management" },
-				{ "listItem": "Service Level Agreement (SLA)" },
+				{ "listItem": "Custom software & automation" },
+				{ "listItem": "Managed team-wide business email" },
+				{ "listItem": "Advanced API & CRM integrations" },
+				{ "listItem": "Dedicated account manager & SLA" },
 				{ "listItem": "Emergency & weekend support" },
-				{ "listItem": "Technology consulting & roadmap planning" }
+				{ "listItem": "Technology consulting & roadmap" }
 			]
 		},
 		"footer": {
-			"buttonName": "Contact sales",
+			"buttonName": "Connect with the team!",
 			"buttonLink": "/contact"
 		},
 		"type": "basic"
