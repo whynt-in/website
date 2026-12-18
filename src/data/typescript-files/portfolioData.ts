@@ -8,7 +8,7 @@ type PortfolioDataType = {
 }
 
 // Images to be shown on portfolio
-import irysEventsLogoImage from '../../assets/portfolio/irys-logo.webp'
+import vinayachandranDiagramsImage from '../../assets/portfolio/vinayachandran-diagrams.webp'
 import luucesse from '../../assets/alliances/luucesse-logo.webp'
 
 export const portfolioData: Array<Array<PortfolioDataType>> = [
@@ -23,10 +23,11 @@ export const portfolioData: Array<Array<PortfolioDataType>> = [
 	],
 	[
 		{
-			title: 'Irys Event Planners — Luxury Event Planning',
-			subtitle: 'Premium event planning services for the most discerning clients.',
-			image: irysEventsLogoImage,
-			link: 'https://iryseventplanners.com/'
+			title: 'Vinayachandran Diagrams',
+			subtitle:
+				'A visual language for software error triage, inspired by the NFPA 704 Safety Diamond.',
+			image: vinayachandranDiagramsImage,
+			link: 'https://vinayachandran-diagrams.whynt.in/'
 		}
 	]
 ]

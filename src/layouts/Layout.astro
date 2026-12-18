@@ -4,6 +4,7 @@
 
 // UI Components
 import NavigationBar from '../components/ui/NavigationBar.astro'
+import DiagramsBanner from '../components/ui/DiagramsBanner.astro'
 import Main from '../components/ui/Main.astro'
 import Footer from '../components/ui/Footer.astro'
 import Header from '../components/blocks/head/Header.astro'
@@ -41,6 +42,7 @@ const { title, description, ogImage, noindex, classes } = Astro.props
 			{ [`${classes}`]: classes }
 		]}
 	>
+		<DiagramsBanner />
 		<NavigationBar />
 		<Main>
 			<slot />
